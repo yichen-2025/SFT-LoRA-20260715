@@ -1,0 +1,42 @@
+# 模型权重（大文件，不提交）
+Qwen/
+
+# 数据集（大文件，不提交）
+raw_datasets/
+processed/
+train/
+test/
+
+# 日志和报告
+logs/
+lora_reports/
+test_reports/
+results/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 虚拟环境
+venv/
+.env/
+.conda/
+
+# CUDA 缓存
+*.cuo
+
+# 编辑器配置
+.vscode/
+.idea/
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.tmp
+*.temp
+
+# 模型检查点
+checkpoint/
